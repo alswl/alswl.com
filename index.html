@@ -3,10 +3,10 @@
 <head>
     <title>alswl.com</title>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
     <style>
         html {
-            background-color: #0078ff;
+            background-color: #00bcb7;
         }
 
         body {
@@ -33,6 +33,15 @@
             min-height: 100vh;
             min-height: 100dvh;
             padding: 1rem;
+        }
+
+        @supports (padding: max(0px)) {
+            .cover-container {
+                padding: max(1rem, env(safe-area-inset-top, 0px))
+                         max(1rem, env(safe-area-inset-right, 0px))
+                         max(1rem, env(safe-area-inset-bottom, 0px))
+                         max(1rem, env(safe-area-inset-left, 0px));
+            }
         }
 
         h1 {
