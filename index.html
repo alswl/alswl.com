@@ -1,23 +1,66 @@
+<!doctype html>
 <html>
 <head>
     <title>alswl.com</title>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-    <link rel="stylesheet" href="https://cdnjs-76da7a.dijingchao.com/ajax/libs/twitter-bootstrap/4.4.1/css/bootstrap.min.css"
-          integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
     <style>
+        html {
+            background-color: #0078ff;
+        }
+
         body {
-            background: linear-gradient(135deg, rgb(0 255 111) 0%, rgb(0 120 255) 100%);
+            margin: 0;
             color: #333;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.5;
+            text-align: center;
+        }
+
+        body::before {
+            content: "";
+            position: fixed;
+            inset: 0;
+            z-index: -1;
+            background: linear-gradient(135deg, #00ff6f, #0078ff);
+        }
+
+        .cover-container {
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            min-height: 100vh;
+            min-height: 100dvh;
+            padding: 1rem;
+        }
+
+        h1 {
+            margin: 0 0 0.5rem;
+            font-size: 2.5rem;
+            font-weight: 500;
+            line-height: 1.2;
         }
 
         a {
             color: #fff;
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: #0056b3;
+            text-decoration: underline;
         }
 
         .parent {
             display: flex;
             justify-content: center;
+        }
+
+        .parent ul {
+            margin: 0 0 1rem;
+            padding: 0;
+            list-style: none;
         }
 
         .li-inline {
@@ -43,12 +86,14 @@
             background-color: #fff;
             border: 0 solid #000;
         }
+
+        .rel-content img {
+            vertical-align: middle;
+        }
     </style>
 </head>
-<body class="text-center">
-<div class="cover-container d-flex w-100 h-100 p-3 mx-auto flex-column">
-    <header class="masthead mb-auto">
-    </header>
+<body>
+<div class="cover-container">
     <main role="main" class="inner cover">
         <h1 class="cover-heading">Hi, I'm alswl.</h1>
         <div class="parent">
@@ -87,10 +132,6 @@
         </div>
 
     </main>
-    <footer class="mastfoot mt-auto">
-        <div class="inner">
-        </div>
-    </footer>
 </div>
 <script>
     function showRelContent(event) {
